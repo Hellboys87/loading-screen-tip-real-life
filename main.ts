@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const tip =
-  "Tip: Your laundry chair isn't storage; it's a progress bar frozen at 97% since Tuesday.";
+  "Tip: Your laundry chair isn't storage; it's a progress bar frozen at 97% since Tuesday, and it's not finishing itself.";
 
 function countWords(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;
